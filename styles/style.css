@@ -1,0 +1,21 @@
+.card-img-top {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+}
+
+.bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* para que la imagen cubra todo el div */
+    z-index: 0;        /* queda detrás del contenido */
+}
+
+.position-relative > .col-md-6 {
+    position: relative;
+    z-index: 1;        /* contenido encima de la imagen */
+}

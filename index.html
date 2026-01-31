@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles/style.css" >
+    <title>Cafe Artesanal</title>
+</head>
+
+<body>
+    <header
+        class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between py-3 mb-4 border-bottom">
+        <div class="col-md-3 mb-2 mb-md-0"> <a href="/" class="d-inline-flex link-body-emphasis text-decoration-none">
+                <svg class="bi" width="40" height="32" role="img" aria-label="Bootstrap">
+                    <use xlink:href="#bootstrap"></use>
+                </svg> </a> </div>
+        <ul class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0">
+            <li><a href="#" class="nav-link px-2 link-secondary">Inicio</a></li>
+            <li><a href="#" class="nav-link px-2">Sobre Nosotros</a></li>
+            <li><a href="#" class="nav-link px-2">Productos</a></li>
+            <li><a href="#" class="nav-link px-2">Contactanos</a></li>
+
+        </ul>
+        <div class="col-md-3 text-end"> <button type="button" class="btn btn-outline-primary me-2">Iniciar
+                Sesion</button>
+            <button type="button" class="btn btn-primary">Registrarse</button>
+        </div>
+    </header>
+
+    <main>
+        <!--CENTRAL-->
+        <div class="position-relative overflow-hidden p-3 p-md-5 m-md-3 text-center bg-body-tertiary">
+            <div class="col-md-6 p-lg-5 mx-auto my-5">
+                <h1 class="display-3 fw-bold">Cafe Artesanal</h1>
+                <h3 class="fw-normal text-muted mb-3">Un sabor que te transporta</h3>
+                <div class="d-flex gap-3 justify-content-center lead fw-normal"> <a class="icon-link" href="#">
+                        Saber mas
+                        <svg class="bi" aria-hidden="true">
+                            <use xlink:href="#chevron-right"></use>
+                        </svg> </a> <a class="icon-link" href="#">
+                        Comprar
+                        <svg class="bi" aria-hidden="true">
+                            <use xlink:href="#chevron-right"></use>
+                        </svg> </a> </div>
+            </div>
+            <div class="product-device shadow-sm d-none d-md-block"></div>
+            <div class="product-device product-device-2 shadow-sm d-none d-md-block"></div>
+        </div>
+
+        <!--PRODUCTOS-->
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+            <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/espresso.png" class="card-img-top" alt="espresso" height="230">
+                    <div class="card-body">
+                        <h6 class="card-title">Espresso</h6>
+                        <p class="card-text">Café negro, fuerte y concentrado, con crema dorada. </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/cafeconleche.jpg" class="card-img-top" alt="espresso" height="230">
+                    <div class="card-body">
+                        <h6 class="card-title">Cafe con Leche</h6>
+                        <p class="card-text">Café negro, fuerte y concentrado, con leche de su preferencia. </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/cappuccino.jpg" class="card-img-top" alt="espresso" height="230">
+                    <div class="card-body">
+                        <h6 class="card-title">Capuchino</h6>
+                        <p class="card-text">Café con espresso, leche vaporizada y espuma, suave y cremoso. </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/mocha.jpg" class="card-img-top" alt="espresso" height="230">
+                    <div class="card-body">
+                        <h6 class="card-title">Moca</h6>
+                        <p class="card-text">Un moca es café con chocolate y leche, dulce y cremoso. </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/lattehelado.jpg" class="card-img-top" alt="espresso" height="225">
+                    <div class="card-body">
+                        <h6 class="card-title">Latte Helado</h6>
+                        <p class="card-text">Café con leche frío y hielo, suave y refrescante. </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/lattefrape.jpg" class="card-img-top" alt="espresso" height="225">
+                    <div class="card-body">
+                        <h6 class="card-title">Latte Frappe</h6>
+                        <p class="card-text">Café con leche, hielo y crema batida, frío y cremoso. </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+       <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/batidofresa.jpg" class="card-img-top" alt="espresso" height="225">
+                    <div class="card-body">
+                        <h6 class="card-title">Batido de Fresa y Platano</h6>
+                        <p class="card-text">Bebida fría y cremosa hecha con fresas, plátano y leche o yogurt. </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/rollodetocino.jpg" class="card-img-top" alt="espresso" height="225">
+                    <div class="card-body">
+                        <h6 class="card-title">Rollo de Tocino</h6>
+                        <p class="card-text">Dos lonchas de tocino en un panecillo de papa servido con una opción de kétchup o salsa marrón. 514 kcal</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/tostadadeaguacate.jpg" class="card-img-top" alt="espresso" height="225">
+                    <div class="card-body">
+                        <h6 class="card-title">Tostada de Aguacate</h6>
+                        <p class="card-text">Aguacate machacado, tomate, rúcula y hojuelas de chile sobre dos rebanadas de pan de masa madre tostado. 372 kcal </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/panqueques.jpg" class="card-img-top" alt="espresso" height="225">
+                    <div class="card-body">
+                        <h6 class="card-title">Panqueques</h6>
+                        <p class="card-text">Cinco panqueques en capas con frutas del bosque y cubiertos con crema batida vegana. 516kcal </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/bagelpollo.jpg" class="card-img-top" alt="espresso" height="225">
+                    <div class="card-body">
+                        <h6 class="card-title">Bagel de Pollo</h6>
+                        <p class="card-text">Pechuga de pollo, lonchas de tocino, rodajas de tomate, mayonesa vegana y lechuga romana. 414kcal </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+               <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/flordechocolate.jpg" class="card-img-top" alt="espresso" height="225">
+                    <div class="card-body">
+                        <h6 class="card-title">Flor de chocolate</h6>
+                        <p class="card-text">Praliné crujiente de chocolate salado, galleta de cacao sin harina, cremoso de chocolate, gel de cacao, ganache de chocolate batido. </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/galletadechocolate.jpg" class="card-img-top" alt="espresso" height="225">
+                    <div class="card-body">
+                        <h6 class="card-title">Galleta de Chocolate</h6>
+                        <p class="card-text">Masa de galleta de chocolate negro, praliné de chocolate, caramelo de chocolate. </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/mango.jpg" class="card-img-top" alt="espresso" height="225">
+                    <div class="card-body">
+                        <h6 class="card-title">Mango</h6>
+                        <p class="card-text">Gel de vainilla, mango, lima, mango fresco, ganache de mango. </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+               <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="assets/img/tartamacadamia.jpg" class="card-img-top" alt="espresso" height="225">
+                    <div class="card-body">
+                        <h6 class="card-title">Tarta de Macadamia</h6>
+                        <p class="card-text">Masa dulce, praliné crujiente de macadamia, caramelo suave, gianduja de macadamia, ganache de vainilla. </p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="btn-group"> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Comprar</button> <button type="button"
+                                    class="btn btn-sm btn-outline-secondary">Ver mas detalle</button> </div> <small
+                                class="text-body-secondary"></small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="container">
+                <footer class="py-3 my-4">
+                    <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+                        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">inicio</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Sobre nosotros</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Productos</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Contactanos</a></li>
+                    </ul>
+                    <p class="text-center text-body-secondary">© 2025 Company, Inc</p>
+                </footer>
+            </div>
+        </footer>
+
+    </main>
+
+
+</body>
+
+</html>
